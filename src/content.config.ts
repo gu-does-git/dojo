@@ -23,7 +23,7 @@ const drillsCollection = defineCollection({
         difficulty: z.enum(['N5', 'N4', 'N3', 'N2', 'N1']).optional(),
         tense: z.string().optional(),
         hint: z.string().optional(),
-      })
+      }),
     ),
   }),
 });

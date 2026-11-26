@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "oxlint": {
+      "command": "oxlint",
+      "args": ["--lsp"],
+      "fileTypes": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs"],
+      "rootMarkers": [".oxlintrc.json", "package.json"],
+      "isLinter": true
+    },
+    "astro": {
+      "initOptions": {
+        "typescript": { "tsdk": "node_modules/typescript/lib" }
+      }
+    }
+  }
+}

@@ -19,6 +19,7 @@ Japanese grammar learning platform — interactive drills with instant feedback.
 - **Deployment**: `japanese.gudoes.dev`
 
 ## Features
+
 - Romaji → kana input conversion via WanaKana (IME binding, works in reversed mode too)
 - Furigana display with toggle (ruby annotations via react-furi)
 - Reversed mode — swap prompt/answer to drill both directions (resets drill)
@@ -35,12 +36,15 @@ Japanese grammar learning platform — interactive drills with instant feedback.
 - Pill-shaped toggle switches with sliding indicators
 
 ## Drills
-| Drill | Route | Level | Type |
-|---|---|---|---|
-| Past Form | `/drills/past-form` | N5 | conjugation |
-| Particles | `/drills/particles` | N5 | particles |
-| て Form | `/drills/te-form` | N5 | conjugation |
+
+| Drill     | Route               | Level | Type        |
+| --------- | ------------------- | ----- | ----------- |
+| Past Form | `/drills/past-form` | N5    | conjugation |
+| Particles | `/drills/particles` | N5    | particles   |
+| て Form   | `/drills/te-form`   | N5    | conjugation |
+
 ## Project Structure
+
 ```
 src/
 ├── content.config.ts              — Zod schemas for content collections
@@ -90,11 +94,14 @@ src/
 For particle drills, prompts use `___` as a blank placeholder for the answer. The schema also defines an optional `reading` field (per-segment hiragana for furigana rendering) — not yet populated in drill data.
 
 ## Getting Started
+
 ```bash
 bun install    # install deps + husky hooks
 bun run dev    # start dev server at http://localhost:4321
 ```
+
 Open `http://localhost:4321`.
+
 ```bash
 bun test       # run test suite (husky pre-commit hook)
 ```
