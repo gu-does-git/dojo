@@ -18,13 +18,13 @@ const categories = [
   { type: 'kana', icon: '仮', label: 'Kana Practice', color: 'success', desc: 'Hiragana and katakana recall with audio and mnemonics. Pick the rows you want to drill.' },
 ];
 
-function getLevels(drills: any[], type: string) {
-  const levels = [...new Set(drills.filter(d => d.data.type === type).map(d => d.data.level))];
-  return levels.sort().join(' – ');
+function getLevels(list: any[], type: string) {
+  const levels = [...new Set(list.filter(d => d.data.type === type).map(d => d.data.level))];
+  return levels.toSorted().join(' – ');
 }
 
-function getCount(drills: any[], type: string) {
-  return drills.filter(d => d.data.type === type).reduce((sum, d) => sum + d.data.questions.length, 0);
+function getCount(list: any[], type: string) {
+  return list.filter(d => d.data.type === type).reduce((sum, d) => sum + d.data.questions.length, 0);
 }
 ---
 

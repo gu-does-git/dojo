@@ -23,7 +23,7 @@ if (!drill) {
 }
 
 // Shuffle questions on the server
-const shuffledQuestions = drill.data?.questions ? [...drill.data.questions].sort(() => Math.random() - 0.5) : [];
+const shuffledQuestions = drill.data?.questions ? drill.data.questions.toSorted(() => Math.random() - 0.5) : [];
 ---
 
 <DrillLayout title={drill.data?.title || 'Drill'}>

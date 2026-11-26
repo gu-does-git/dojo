@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useSyncExternalStore } from 'react';
 import { toHiragana, bind, unbind } from 'wanakana';
 import confetti from 'canvas-confetti';
 import { Icon } from '@iconify/react';
@@ -26,6 +26,8 @@ interface Props {
 
 type Phase = 'answering' | 'feedback' | 'complete';
 
+const emptySubscribe = () => () => {};
+
 export default function DrillSession({ questions, cheatsheetUrl, drillType }: Props) {
   const [shuffled] = useState(() => {
     const a = [...questions];
@@ -49,20 +51,20 @@ export default function DrillSession({ questions, cheatsheetUrl, drillType }: Pr
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
   const [toast, setToast] = useState<string | null>(null);
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false,
+  );
   const [results, setResults] = useState<Array<{ question: Question; userAnswer: string; correct: boolean }>>([]);
   const [menuOpen, setMenuOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  useEffect(() => {
     if (phase === 'complete' && score === shuffled.length) {
       confetti({ particleCount: 150, spread: 80, origin: { y: 0.6 } });
     }
-  }, [phase]);
+  }, [phase, score, shuffled.length]);
 
   const currentQuestion = shuffled[currentIdx];
   const activeAnswer = polite ? (currentQuestion.politeAnswer ?? currentQuestion.answer) : currentQuestion.answer;
@@ -87,19 +89,17 @@ export default function DrillSession({ questions, cheatsheetUrl, drillType }: Pr
   const desktopGridClass = { 1: 'sm:grid-cols-1', 2: 'sm:grid-cols-2', 3: 'sm:grid-cols-3', 4: 'sm:grid-cols-4' }[desktopCols];
 
   useEffect(() => {
-    if (mounted && phase === 'answering' && inputRef.current) {
-      const timer = setTimeout(() => {
-        if (inputRef.current) {
-          bind(inputRef.current);
-          inputRef.current.focus();
-        }
-      }, 0);
-      return () => {
-        clearTimeout(timer);
-        if (inputRef.current) unbind(inputRef.current);
-      };
-    }
-  }, [mounted, currentIdx, reversed, phase]);
+    const el = inputRef.current;
+    if (!mounted || phase !== 'answering' || !el) return;
+    const timer = setTimeout(() => {
+      bind(el);
+      el.focus();
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+      unbind(el);
+    };
+  }, [mounted, phase]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useMemo } from 'react';
+import React, { useState, useRef, useEffect, useMemo, useCallback, useSyncExternalStore } from 'react';
 import confetti from 'canvas-confetti';
 import { Icon } from '@iconify/react';
 import { LoaderSVG } from './LoaderSVG';
@@ -51,6 +51,43 @@ function speak(char: string) {
   window.speechSynthesis.speak(u);
 }
 
+const emptySubscribe = () => () => {};
+
+const groupAccentClass = (group: KanaGroup) => {
+  switch (group) {
+    case 'main':
+      return 'text-accent';
+    case 'dakuten':
+      return 'text-success';
+    case 'combination':
+      return 'text-gold';
+  }
+};
+
+const KanaRowTile = ({
+  row,
+  allSelected,
+  onToggle,
+}: {
+  row: { rowChar: string; items: Kana[] };
+  allSelected: boolean;
+  onToggle: () => void;
+}) => (
+  <button
+    onClick={onToggle}
+    type="button"
+    aria-pressed={allSelected}
+    className={`flex flex-col items-center justify-center py-3 px-2 rounded-lg border transition-all duration-150 active:scale-95 cursor-pointer ${allSelected ? 'bg-accent-mid border-accent' : 'bg-surface-2 border-border hover:border-border-strong hover:bg-surface-3'}`}
+  >
+    <span style={{ fontFamily: 'var(--font-jp)' }} className="text-2xl leading-none mb-0.5">
+      {row.rowChar}
+    </span>
+    {allSelected && (
+      <span className="text-[10px] uppercase tracking-wider text-muted/70 animate-fade-in">{row.items[0].romaji}</span>
+    )}
+  </button>
+);
+
 type Phase = 'setup' | 'quiz' | 'complete';
 
 export default function KanaSession() {
@@ -62,16 +99,16 @@ export default function KanaSession() {
   const [results, setResults] = useState<Record<string, number>>({});
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
-  const [mounted, setMounted] = useState(false);
   const [showHint, setShowHint] = useState(false);
   const [shaking, setShaking] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const [chartOpen, setChartOpen] = useState<'hiragana' | 'katakana' | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false,
+  );
 
   const current = queue[index];
 
@@ -100,11 +137,11 @@ export default function KanaSession() {
   // ─── Toggle handlers ───
   const toggleRow = (script: KanaScript, group: KanaGroup, rowChar: string) => {
     const rowItems = KANA.filter((k) => k.script === script && k.group === group && k.rowChar === rowChar);
-    const allSelected = rowItems.every((k) => selected.has(k.char));
+    const rowAllSelected = rowItems.every((k) => selected.has(k.char));
     setSelected((prev) => {
       const next = new Set(prev);
       for (const k of rowItems) {
-        if (allSelected) next.delete(k.char);
+        if (rowAllSelected) next.delete(k.char);
         else next.add(k.char);
       }
       return next;
@@ -113,11 +150,11 @@ export default function KanaSession() {
 
   const toggleGroup = (script: KanaScript, group: KanaGroup) => {
     const items = KANA.filter((k) => k.script === script && k.group === group);
-    const allSelected = items.every((k) => selected.has(k.char));
+    const groupAllSelected = items.every((k) => selected.has(k.char));
     setSelected((prev) => {
       const next = new Set(prev);
       for (const k of items) {
-        if (allSelected) next.delete(k.char);
+        if (groupAllSelected) next.delete(k.char);
         else next.add(k.char);
       }
       return next;
@@ -206,11 +243,11 @@ export default function KanaSession() {
     setPhase('setup');
   };
 
-  const handleEndEarly = () => {
+  const handleEndEarly = useCallback(() => {
     setPhase('complete');
-  };
+  }, []);
 
-  const handleGiveUp = () => {
+  const handleGiveUp = useCallback(() => {
     if (!current) return;
     setStreak(0);
     setResults((prev) => ({ ...prev, [current.char]: (prev[current.char] || 0) + 1 }));
@@ -222,14 +259,14 @@ export default function KanaSession() {
     } else {
       setPhase('complete');
     }
-  };
+  }, [current, index, queue.length]);
 
   // ─── Effects ───
   useEffect(() => {
     if (phase === 'quiz' && inputRef.current) {
       inputRef.current.focus();
     }
-  }, [phase, index, shaking]);
+  }, [phase]);
 
   useEffect(() => {
     if (phase === 'complete') {
@@ -287,7 +324,7 @@ export default function KanaSession() {
     };
     window.addEventListener('keydown', onKey, { capture: true });
     return () => window.removeEventListener('keydown', onKey, { capture: true } as EventListenerOptions);
-  }, [phase, current, index, chartOpen]);
+  }, [phase, current, chartOpen, handleGiveUp, handleEndEarly]);
 
   if (!mounted) return <LoaderSVG />;
 
@@ -344,41 +381,6 @@ export default function KanaSession() {
 
   // ─── Setup Phase ───
   if (phase === 'setup') {
-    const groupAccentClass = (group: KanaGroup) => {
-      switch (group) {
-        case 'main':
-          return 'text-accent';
-        case 'dakuten':
-          return 'text-success';
-        case 'combination':
-          return 'text-gold';
-      }
-    };
-
-    const KanaRowTile = ({
-      row,
-      allSelected,
-      onToggle,
-    }: {
-      row: { rowChar: string; items: Kana[] };
-      allSelected: boolean;
-      onToggle: () => void;
-    }) => (
-      <button
-        onClick={onToggle}
-        type="button"
-        aria-pressed={allSelected}
-        className={`flex flex-col items-center justify-center py-3 px-2 rounded-lg border transition-all duration-150 active:scale-95 cursor-pointer ${allSelected ? 'bg-accent-mid border-accent' : 'bg-surface-2 border-border hover:border-border-strong hover:bg-surface-3'}`}
-      >
-        <span style={{ fontFamily: 'var(--font-jp)' }} className="text-2xl leading-none mb-0.5">
-          {row.rowChar}
-        </span>
-        {allSelected && (
-          <span className="text-[10px] uppercase tracking-wider text-muted/70 animate-fade-in">{row.items[0].romaji}</span>
-        )}
-      </button>
-    );
-
     const scripts: KanaScript[] = ['hiragana', 'katakana'];
 
     return (
@@ -629,7 +631,7 @@ export default function KanaSession() {
   // Problem kana sorted by attempts desc
   const problemKana = Object.entries(results)
     .filter(([, v]) => v > 0)
-    .sort(([aChar, a], [bChar, b]) => b - a || aChar.localeCompare(bChar));
+    .toSorted(([aChar, a], [bChar, b]) => b - a || aChar.localeCompare(bChar));
 
   return (
     <div className="text-center py-8 sm:py-16 animate-slide-up">

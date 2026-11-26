@@ -12,6 +12,7 @@
   },
   "ignorePatterns": ["node_modules/**", "dist/**", ".astro/**", "public/**"],
   "rules": {
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
     "react/react-in-jsx-scope": "off",
     "react-hooks/exhaustive-deps": "warn",
     "react/set-state-in-effect": "warn"
