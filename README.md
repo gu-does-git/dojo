@@ -28,6 +28,7 @@ Japanese grammar learning platform — interactive drills with instant feedback.
 - Streak tracking with milestone toasts (🔥3, ⚡5, 🏆10)
 - Results screen: score card, stats, scrollable question history
 - Confetti on perfect score
+- **Conjugation Gym** (`/gym`) — rule-based conjugation trainer: pick forms and verb groups, 20/50/endless sessions, a recognition question every 5th turn, per-form accuracy, weak-spot badge and missed-question review
 - Hydration loading state (spinner before React mount)
 - **Dark-only warm-tone design** (#1a1816 bg, #5b6abf accent, #b8952f gold)
 - Dynamic drill routing via content collections (getStaticPaths)
@@ -52,6 +53,10 @@ src/
 │   ├── past-form.json
 │   ├── particles.json
 │   └── te-form.json
+├── data/
+│   └── verbs.ts                  — verb lexicon (kanji, kana, group, gloss, JLPT)
+├── lib/
+│   └── conjugation/              — rule engine + tests, golden-checked against drill JSON
 ├── components/
 │   ├── DrillSession.tsx           — main drill React island (342 lines, 14 useState)
 │   ├── FuriganaText.tsx           — ruby/furigana renderer via react-furi
@@ -65,6 +70,7 @@ src/
 │   └── global.css                 — Tailwind v4 @theme, resets, animations
 └── pages/
     ├── index.astro                — landing page with stats
+    ├── gym.astro                  — Conjugation Gym (setup, question, summary)
     └── drills/
         ├── index.astro            — drill listing with client-side filter
         └── [slug].astro           — dynamic drill session page

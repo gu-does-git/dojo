@@ -9,7 +9,7 @@
 
   --color-fg: #ede8df;
   --color-fg-secondary: #b5b0a5;
-  --color-muted: #7a756c;
+  --color-muted: #9a9587;
 
   --color-border: rgba(237, 232, 223, 0.08);
   --color-border-strong: rgba(237, 232, 223, 0.15);
@@ -20,8 +20,9 @@
 
   --color-success: #4e9a6d;
   --color-success-bg: rgba(78, 154, 109, 0.12);
-  --color-error: #c45858;
-  --color-error-bg: rgba(196, 88, 88, 0.12);
+  --color-error: #d97070;
+  --color-error-bg: rgba(217, 112, 112, 0.12);
+  --color-error-glow: rgba(217, 112, 112, 0.45);
   --color-gold: #b8952f;
   --color-gold-soft: rgba(184, 149, 47, 0.12);
 

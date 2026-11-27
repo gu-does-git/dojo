@@ -16,6 +16,7 @@ const { current = 'home' } = Astro.props;
       <li><a href="/" class:list={['text-sm font-medium no-underline px-4 py-2.5 min-h-[44px] flex items-center rounded-full transition-colors duration-150', current === 'home' ? 'text-fg bg-surface-2' : 'text-muted hover:text-fg-secondary hover:bg-border']}>Home</a></li>
       <li><a href="/kana" class:list={['text-sm font-medium no-underline px-4 py-2.5 min-h-[44px] flex items-center rounded-full transition-colors duration-150', current === 'kana' ? 'text-fg bg-surface-2' : 'text-muted hover:text-fg-secondary hover:bg-border']}>Kana</a></li>
       <li><a href="/drills" class:list={['text-sm font-medium no-underline px-4 py-2.5 min-h-[44px] flex items-center rounded-full transition-colors duration-150', current === 'drills' ? 'text-fg bg-surface-2' : 'text-muted hover:text-fg-secondary hover:bg-border']}>Drills</a></li>
+      <li><a href="/gym" class:list={['text-sm font-medium no-underline px-4 py-2.5 min-h-[44px] flex items-center rounded-full transition-colors duration-150', current === 'gym' ? 'text-fg bg-surface-2' : 'text-muted hover:text-fg-secondary hover:bg-border']}>Gym</a></li>
     </ul>
 
     <!-- Hamburger button (mobile only) -->
@@ -36,7 +37,8 @@ const { current = 'home' } = Astro.props;
       <div class="border-t border-border bg-bg/95 backdrop-blur-lg">
         <a href="/" class:list={['block px-6 py-3 min-h-[44px] flex items-center text-base font-medium no-underline border-b border-border transition-colors duration-150', current === 'home' ? 'text-fg bg-surface-2' : 'text-fg-secondary hover:bg-surface-2']}>Home</a>
         <a href="/kana" class:list={['block px-6 py-3 min-h-[44px] flex items-center text-base font-medium no-underline border-b border-border transition-colors duration-150', current === 'kana' ? 'text-fg bg-surface-2' : 'text-fg-secondary hover:bg-surface-2']}>Kana</a>
-        <a href="/drills" class:list={['block px-6 py-3 min-h-[44px] flex items-center text-base font-medium no-underline transition-colors duration-150', current === 'drills' ? 'text-fg bg-surface-2' : 'text-fg-secondary hover:bg-surface-2']}>Drills</a>
+        <a href="/drills" class:list={['block px-6 py-3 min-h-[44px] flex items-center text-base font-medium no-underline border-b border-border transition-colors duration-150', current === 'drills' ? 'text-fg bg-surface-2' : 'text-fg-secondary hover:bg-surface-2']}>Drills</a>
+        <a href="/gym" class:list={['block px-6 py-3 min-h-[44px] flex items-center text-base font-medium no-underline transition-colors duration-150', current === 'gym' ? 'text-fg bg-surface-2' : 'text-fg-secondary hover:bg-surface-2']}>Gym</a>
       </div>
     </div>
   </div>
