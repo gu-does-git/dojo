@@ -1,0 +1,129 @@
+{
+  "id": "minna-25-tara-temo",
+  "title": "Minna 25 — たら & ても",
+  "description": "Given a polite sentence, type the predicate with たら (if/when) or ても (even if).",
+  "level": "N5",
+  "type": "conjugation",
+  "questions": [
+    {
+      "prompt": "お金が あります。",
+      "reading": "おかねが あります。",
+      "romaji": "Okane ga arimasu.",
+      "cue": "たら",
+      "answer": "あったら",
+      "answerRomaji": "attara",
+      "difficulty": "N5",
+      "hint": "た形 + ら: あります → あった + ら"
+    },
+    {
+      "prompt": "駅に 着きます。",
+      "reading": "えきに つきます。",
+      "romaji": "Eki ni tsukimasu.",
+      "cue": "たら",
+      "answer": "着いたら",
+      "answerRomaji": "tsuitara",
+      "difficulty": "N5",
+      "hint": "た形 + ら: 着いた + ら"
+    },
+    {
+      "prompt": "うちへ 帰ります。",
+      "reading": "うちへ かえります。",
+      "romaji": "Uchi e kaerimasu.",
+      "cue": "たら",
+      "answer": "帰ったら",
+      "answerRomaji": "kaettara",
+      "difficulty": "N5",
+      "hint": "た形 + ら: 帰った + ら"
+    },
+    {
+      "prompt": "雨が 降ります。",
+      "reading": "あめが ふります。",
+      "romaji": "Ame ga furimasu.",
+      "cue": "たら",
+      "answer": "降ったら",
+      "answerRomaji": "futtara",
+      "difficulty": "N5",
+      "hint": "た形 + ら: 降った + ら"
+    },
+    {
+      "prompt": "春に なります。",
+      "reading": "はるに なります。",
+      "romaji": "Haru ni narimasu.",
+      "cue": "たら",
+      "answer": "なったら",
+      "answerRomaji": "nattara",
+      "difficulty": "N5",
+      "hint": "た形 + ら: なった + ら"
+    },
+    {
+      "prompt": "この かばんは 高いです。",
+      "reading": "この かばんは たかいです。",
+      "romaji": "Kono kaban wa takai desu.",
+      "cue": "ても",
+      "answer": "高くても",
+      "answerRomaji": "takakutemo",
+      "difficulty": "N5",
+      "hint": "い-adjective: 高い → 高く + ても"
+    },
+    {
+      "prompt": "この 公園は 静かです。",
+      "reading": "この こうえんは しずかです。",
+      "romaji": "Kono kouen wa shizuka desu.",
+      "cue": "ても",
+      "answer": "静かでも",
+      "answerRomaji": "shizukademo",
+      "difficulty": "N5",
+      "hint": "な-adjective: 静か + でも"
+    },
+    {
+      "prompt": "学生です。",
+      "reading": "がくせいです。",
+      "romaji": "Gakusei desu.",
+      "cue": "ても",
+      "answer": "学生でも",
+      "answerRomaji": "gakuseidemo",
+      "difficulty": "N5",
+      "hint": "noun: 学生 + でも"
+    },
+    {
+      "prompt": "今 行きます。",
+      "reading": "いま いきます。",
+      "romaji": "Ima ikimasu.",
+      "cue": "ても",
+      "answer": "行っても",
+      "answerRomaji": "ittemo",
+      "difficulty": "N5",
+      "hint": "て形 + も: 行って + も"
+    },
+    {
+      "prompt": "この 説明は 何回も 読みます。",
+      "reading": "この せつめいは なんかいも よみます。",
+      "romaji": "Kono setsumei wa nankai mo yomimasu.",
+      "cue": "ても",
+      "answer": "読んでも",
+      "answerRomaji": "yondemo",
+      "difficulty": "N5",
+      "hint": "て形 + も: 読んで + も"
+    },
+    {
+      "prompt": "この 問題は 考えます。",
+      "reading": "この もんだいは かんがえます。",
+      "romaji": "Kono mondai wa kangaemasu.",
+      "cue": "ても",
+      "answer": "考えても",
+      "answerRomaji": "kangaetemo",
+      "difficulty": "N5",
+      "hint": "て形 + も: 考えて + も"
+    },
+    {
+      "prompt": "外は 寒いです。",
+      "reading": "そとは さむいです。",
+      "romaji": "Soto wa samui desu.",
+      "cue": "ても",
+      "answer": "寒くても",
+      "answerRomaji": "samukutemo",
+      "difficulty": "N5",
+      "hint": "い-adjective: 寒い → 寒く + ても"
+    }
+  ]
+}

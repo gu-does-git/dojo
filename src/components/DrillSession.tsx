@@ -16,6 +16,7 @@ interface Question {
   difficulty?: 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
   tense?: string;
   hint?: string;
+  cue?: string;
 }
 
 interface Props {
@@ -400,6 +401,7 @@ export default function DrillSession({ questions, cheatsheetUrl, drillType }: Pr
                 <FuriganaText word={displayPrompt} reading={furigana} showFuri={showFurigana} spacing="loose" rtMargin="mb-2" />
               )}
             </div>
+            {currentQuestion.cue && <p className="text-sm text-muted italic mb-2">{currentQuestion.cue}</p>}
             {!reversed && (
               <p
                 className={`text-sm text-muted/70 tracking-wide font-mono tabular-nums transition-opacity duration-300 ${showRomaji ? 'opacity-100' : 'opacity-0'}`}

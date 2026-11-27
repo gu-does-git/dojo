@@ -1,0 +1,129 @@
+{
+  "id": "minna-23-toki-to",
+  "title": "Minna 23 — とき & と",
+  "description": "Given a polite sentence, type the predicate with とき or with と for inevitable results.",
+  "level": "N5",
+  "type": "conjugation",
+  "questions": [
+    {
+      "prompt": "新聞を 読みます。",
+      "reading": "しんぶんを よみます。",
+      "romaji": "Shinbun o yomimasu.",
+      "cue": "とき",
+      "answer": "読むとき",
+      "answerRomaji": "yomutoki",
+      "difficulty": "N5",
+      "hint": "辞書形 + とき: 読む + とき"
+    },
+    {
+      "prompt": "東京へ 行きました。",
+      "reading": "とうきょうへ いきました。",
+      "romaji": "Toukyou e ikimashita.",
+      "cue": "とき",
+      "answer": "行ったとき",
+      "answerRomaji": "ittatoki",
+      "difficulty": "N5",
+      "hint": "た形 + とき for a completed action: 行った + とき"
+    },
+    {
+      "prompt": "朝ごはんを 食べません。",
+      "reading": "あさごはんを たべません。",
+      "romaji": "Asagohan o tabemasen.",
+      "cue": "とき",
+      "answer": "食べないとき",
+      "answerRomaji": "tabenaitoki",
+      "difficulty": "N5",
+      "hint": "ない形 + とき: 食べない + とき"
+    },
+    {
+      "prompt": "暇です。",
+      "reading": "ひまです。",
+      "romaji": "Hima desu.",
+      "cue": "とき",
+      "answer": "暇なとき",
+      "answerRomaji": "himanatoki",
+      "difficulty": "N5",
+      "hint": "な-adjective + な + とき: 暇な + とき"
+    },
+    {
+      "prompt": "学生でした。",
+      "reading": "がくせいでした。",
+      "romaji": "Gakusei deshita.",
+      "cue": "とき",
+      "answer": "学生のとき",
+      "answerRomaji": "gakuseinotoki",
+      "difficulty": "N5",
+      "hint": "noun + の + とき: 学生の + とき"
+    },
+    {
+      "prompt": "図書館は 静かです。",
+      "reading": "としょかんは しずかです。",
+      "romaji": "Toshokan wa shizuka desu.",
+      "cue": "とき",
+      "answer": "静かなとき",
+      "answerRomaji": "shizukanatoki",
+      "difficulty": "N5",
+      "hint": "な-adjective + な + とき: 静かな + とき"
+    },
+    {
+      "prompt": "寒いです。",
+      "reading": "さむいです。",
+      "romaji": "Samui desu.",
+      "cue": "とき",
+      "answer": "寒いとき",
+      "answerRomaji": "samuitoki",
+      "difficulty": "N5",
+      "hint": "い-adjective keeps い: 寒い + とき"
+    },
+    {
+      "prompt": "忙しいです。",
+      "reading": "いそがしいです。",
+      "romaji": "Isogashii desu.",
+      "cue": "とき",
+      "answer": "忙しいとき",
+      "answerRomaji": "isogashiitoki",
+      "difficulty": "N5",
+      "hint": "い-adjective keeps い: 忙しい + とき"
+    },
+    {
+      "prompt": "この ボタンを 押します。",
+      "reading": "この ボタンを おします。",
+      "romaji": "Kono botan o oshimasu.",
+      "cue": "と",
+      "answer": "押すと",
+      "answerRomaji": "osuto",
+      "difficulty": "N5",
+      "hint": "辞書形 + と = inevitable result: 押す + と"
+    },
+    {
+      "prompt": "春に なります。",
+      "reading": "はるに なります。",
+      "romaji": "Haru ni narimasu.",
+      "cue": "と",
+      "answer": "なると",
+      "answerRomaji": "naruto",
+      "difficulty": "N5",
+      "hint": "辞書形 + と: なる + と"
+    },
+    {
+      "prompt": "雨が 降ります。",
+      "reading": "あめが ふります。",
+      "romaji": "Ame ga furimasu.",
+      "cue": "と",
+      "answer": "降ると",
+      "answerRomaji": "furuto",
+      "difficulty": "N5",
+      "hint": "辞書形 + と: 降る + と"
+    },
+    {
+      "prompt": "この 道を まっすぐ 行きます。",
+      "reading": "この みちを まっすぐ いきます。",
+      "romaji": "Kono michi o massugu ikimasu.",
+      "cue": "と",
+      "answer": "行くと",
+      "answerRomaji": "ikuto",
+      "difficulty": "N5",
+      "hint": "辞書形 + と: 行く + と"
+    }
+  ]
+}

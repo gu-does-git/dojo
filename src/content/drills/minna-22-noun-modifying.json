@@ -1,0 +1,129 @@
+{
+  "id": "minna-22-noun-modifying",
+  "title": "Minna 22 — Noun-Modifying Clauses",
+  "description": "Put a clause in front of a noun with the plain form (普通形＋N): 作ったケーキ, 行く人, 買った本, 静かな町, 日本語の先生, 食べる時間. Type the plain form the noun needs.",
+  "level": "N5",
+  "type": "conjugation",
+  "questions": [
+    {
+      "prompt": "あれはミラーさんが ___ ケーキです。",
+      "reading": "あれはミラーさんが ___ ケーキです。",
+      "romaji": "Are wa Miraa-san ga ___ keeki desu.",
+      "answer": "作った",
+      "answerRomaji": "tsukutta",
+      "difficulty": "N5",
+      "hint": "Verb before a noun takes the plain form: 作りました → 作った",
+      "cue": "作りました → た形"
+    },
+    {
+      "prompt": "来週東京へ ___ 人はミラーさんです。",
+      "reading": "らいしゅうとうきょうへ ___ ひとはミラーさんです。",
+      "romaji": "Raishuu Toukyou e ___ hito wa Miraa-san desu.",
+      "answer": "行く",
+      "answerRomaji": "iku",
+      "difficulty": "N5",
+      "hint": "Non-past before a noun stays dictionary form: 行きます → 行く",
+      "cue": "行きます → 辞書形"
+    },
+    {
+      "prompt": "昨日 ___ 本はこれです。",
+      "reading": "きのう ___ ほんはこれです。",
+      "romaji": "Kinou ___ hon wa kore desu.",
+      "answer": "買った",
+      "answerRomaji": "katta",
+      "difficulty": "N5",
+      "hint": "Past plain form before a noun: 買いました → 買った",
+      "cue": "買いました → た形"
+    },
+    {
+      "prompt": "これはとても ___ ケーキです。",
+      "reading": "これはとても ___ ケーキです。",
+      "romaji": "Kore wa totemo ___ keeki desu.",
+      "answer": "おいしい",
+      "answerRomaji": "oishii",
+      "difficulty": "N5",
+      "hint": "い-adjective keeps its い and drops です: おいしいです → おいしい",
+      "cue": "おいしいです → 普通形"
+    },
+    {
+      "prompt": "ここは ___ 町です。",
+      "reading": "ここは ___ まちです。",
+      "romaji": "Koko wa ___ machi desu.",
+      "answer": "静かな",
+      "answerRomaji": "shizukana",
+      "difficulty": "N5",
+      "hint": "な-adjective keeps な before the noun: 静かです → 静かな",
+      "cue": "静かです → な形"
+    },
+    {
+      "prompt": "あの人は ___ 先生です。",
+      "reading": "あのひとは ___ せんせいです。",
+      "romaji": "Ano hito wa ___ sensei desu.",
+      "answer": "日本語の",
+      "answerRomaji": "nihongono",
+      "difficulty": "N5",
+      "hint": "A noun before a noun needs の: 日本語です → 日本語の",
+      "cue": "日本語です → の"
+    },
+    {
+      "prompt": "サントスさんが ___ 歌はとてもきれいです。",
+      "reading": "サントスさんが ___ うたはとてもきれいです。",
+      "romaji": "Santosu-san ga ___ uta wa totemo kirei desu.",
+      "answer": "歌った",
+      "answerRomaji": "utatta",
+      "difficulty": "N5",
+      "hint": "The doer inside the clause takes が: 歌いました → 歌った",
+      "cue": "歌いました → た形"
+    },
+    {
+      "prompt": "朝ごはんを ___ 時間がありません。",
+      "reading": "あさごはんを ___ じかんがありません。",
+      "romaji": "Asagohan o ___ jikan ga arimasen.",
+      "answer": "食べる",
+      "answerRomaji": "taberu",
+      "difficulty": "N5",
+      "hint": "時間 takes the dictionary form: 食べます → 食べる時間",
+      "cue": "食べます → 辞書形"
+    },
+    {
+      "prompt": "友だちと映画を ___ 約束をしました。",
+      "reading": "ともだちとえいがを ___ やくそくをしました。",
+      "romaji": "Tomodachi to eiga o ___ yakusoku o shimashita.",
+      "answer": "見る",
+      "answerRomaji": "miru",
+      "difficulty": "N5",
+      "hint": "約束 takes the dictionary form: 見ます → 見る約束",
+      "cue": "見ます → 辞書形"
+    },
+    {
+      "prompt": "あしたは市役所へ ___ 用事があります。",
+      "reading": "あしたはしやくしょへ ___ ようじがあります。",
+      "romaji": "Ashita wa shiyakusho e ___ youji ga arimasu.",
+      "answer": "行く",
+      "answerRomaji": "iku",
+      "difficulty": "N5",
+      "hint": "用事 takes the dictionary form: 行きます → 行く用事",
+      "cue": "行きます → 辞書形"
+    },
+    {
+      "prompt": "昨日 ___ 映画を見ました。",
+      "reading": "きのう ___ えいがをみました。",
+      "romaji": "Kinou ___ eiga o mimashita.",
+      "answer": "おもしろかった",
+      "answerRomaji": "omoshirokatta",
+      "difficulty": "N5",
+      "hint": "い-adjective past before a noun: おもしろかったです → おもしろかった",
+      "cue": "おもしろかったです → 普通形"
+    },
+    {
+      "prompt": "田中さんは ___ 人です。",
+      "reading": "たなかさんは ___ ひとです。",
+      "romaji": "Tanaka-san wa ___ hito desu.",
+      "answer": "親切な",
+      "answerRomaji": "shinsetsuna",
+      "difficulty": "N5",
+      "hint": "な-adjective keeps な before the noun: 親切です → 親切な",
+      "cue": "親切です → な形"
+    }
+  ]
+}

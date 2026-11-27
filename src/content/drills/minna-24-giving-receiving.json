@@ -1,0 +1,129 @@
+{
+  "id": "minna-24-giving-receiving",
+  "title": "Minna 24 — あげる・もらう・くれる",
+  "description": "Practice giving and receiving favors: あげる, もらう and くれる with nouns, plus て-form + auxiliary for doing something for someone.",
+  "level": "N5",
+  "type": "conjugation",
+  "questions": [
+    {
+      "prompt": "わたしは 田中さんに 花を ___。",
+      "reading": "わたしは たなかさんに はなを ___。",
+      "romaji": "Watashi wa Tanaka-san ni hana o ___.",
+      "answer": "あげました",
+      "answerRomaji": "agemashita",
+      "difficulty": "N5",
+      "hint": "The giver is わたし and the receiver is someone else, so use あげる: 花を あげました",
+      "cue": "I gave (to Tanaka)"
+    },
+    {
+      "prompt": "わたしは 山田さんに 本を ___。",
+      "reading": "わたしは やまださんに ほんを ___。",
+      "romaji": "Watashi wa Yamada-san ni hon o ___.",
+      "answer": "もらいました",
+      "answerRomaji": "moraimashita",
+      "difficulty": "N5",
+      "hint": "わたし receives from 山田さん, so use もらう: 本を もらいました",
+      "cue": "I received (from Yamada)"
+    },
+    {
+      "prompt": "山田さんは わたしに 本を ___。",
+      "reading": "やまださんは わたしに ほんを ___。",
+      "romaji": "Yamada-san wa watashi ni hon o ___.",
+      "answer": "くれました",
+      "answerRomaji": "kuremashita",
+      "difficulty": "N5",
+      "hint": "Someone gives to わたし, so use くれる: 本を くれました",
+      "cue": "Yamada gave me a book"
+    },
+    {
+      "prompt": "わたしは おじいさんに 道を ___。",
+      "reading": "わたしは おじいさんに みちを ___。",
+      "romaji": "Watashi wa ojiisan ni michi o ___.",
+      "answer": "教えてあげました",
+      "answerRomaji": "oshieteagemashita",
+      "difficulty": "N5",
+      "hint": "Doing a favor for another person: て form + あげる → 教えてあげました",
+      "cue": "教えます → て形 + あげる"
+    },
+    {
+      "prompt": "わたしは 田中さんに 日本語を ___。",
+      "reading": "わたしは たなかさんに にほんごを ___。",
+      "romaji": "Watashi wa Tanaka-san ni nihongo o ___.",
+      "answer": "教えてもらいました",
+      "answerRomaji": "oshietemoraimashita",
+      "difficulty": "N5",
+      "hint": "Receiving a favor from 田中さん: て form + もらう → 教えてもらいました",
+      "cue": "教えます → て形 + もらう"
+    },
+    {
+      "prompt": "雪ちゃんは わたしに 傘を ___。",
+      "reading": "ゆきちゃんは わたしに かさを ___。",
+      "romaji": "Yuki-chan wa watashi ni kasa o ___.",
+      "answer": "貸してくれました",
+      "answerRomaji": "kashitekuremashita",
+      "difficulty": "N5",
+      "hint": "A favor done for わたし: て form + くれる → 貸してくれました",
+      "cue": "貸します → て形 + くれる"
+    },
+    {
+      "prompt": "わたしは 弟に お菓子を ___。",
+      "reading": "わたしは おとうとに おかしを ___。",
+      "romaji": "Watashi wa otōto ni okashi o ___.",
+      "answer": "買ってあげました",
+      "answerRomaji": "katteagemashita",
+      "difficulty": "N5",
+      "hint": "Doing a favor for someone else: 買う → 買って + あげる → 買ってあげました",
+      "cue": "買います → て形 + あげる"
+    },
+    {
+      "prompt": "わたしは 友だちに 写真を ___。",
+      "reading": "わたしは ともだちに しゃしんを ___。",
+      "romaji": "Watashi wa tomodachi ni shashin o ___.",
+      "answer": "撮ってもらいました",
+      "answerRomaji": "tottemoraimashita",
+      "difficulty": "N5",
+      "hint": "Receiving a favor: 撮る → 撮って + もらう → 撮ってもらいました",
+      "cue": "撮ります → て形 + もらう"
+    },
+    {
+      "prompt": "母は わたしに セーターを ___。",
+      "reading": "ははは わたしに セーターを ___。",
+      "romaji": "Haha wa watashi ni sētā o ___.",
+      "answer": "作ってくれました",
+      "answerRomaji": "tsukuttekuremashita",
+      "difficulty": "N5",
+      "hint": "Mother does it for me: 作る → 作って + くれる → 作ってくれました",
+      "cue": "作ります → て形 + くれる"
+    },
+    {
+      "prompt": "だれが あなたに この 傘を ___ か。",
+      "reading": "だれが あなたに この かさを ___ か。",
+      "romaji": "Dare ga anata ni kono kasa o ___ ka.",
+      "answer": "くれました",
+      "answerRomaji": "kuremashita",
+      "difficulty": "N5",
+      "hint": "The question word だれ takes が as subject, and the receiver is you, so use くれる: くれましたか",
+      "cue": "who gave it to you?"
+    },
+    {
+      "prompt": "わたしは 木村さんに 地図を ___。",
+      "reading": "わたしは きむらさんに ちずを ___。",
+      "romaji": "Watashi wa Kimura-san ni chizu o ___.",
+      "answer": "送ってあげました",
+      "answerRomaji": "okutteagemashita",
+      "difficulty": "N5",
+      "hint": "Doing a favor for Kimura-san: 送る → 送って + あげる → 送ってあげました",
+      "cue": "送ります → て形 + あげる"
+    },
+    {
+      "prompt": "わたしは 課長に レポートを ___。",
+      "reading": "わたしは かちょうに レポートを ___。",
+      "romaji": "Watashi wa kachō ni repōto o ___.",
+      "answer": "見てもらいました",
+      "answerRomaji": "mitemoraimashita",
+      "difficulty": "N5",
+      "hint": "Asking a favor of a superior: 見る → 見て + もらう → 見てもらいました",
+      "cue": "見ます → て形 + もらう"
+    }
+  ]
+}

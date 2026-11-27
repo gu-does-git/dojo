@@ -1,0 +1,510 @@
+{
+  "id": "minna-20-plain-kedo",
+  "title": "Minna 20 — Plain Form & けど",
+  "description": "50 conversions: given a polite predicate with けど, type the plain form plus けど (勉強しますけど → 勉強するけど). Covers verbs, い-adjectives, な-adjectives and nouns in present, negative and past.",
+  "level": "N5",
+  "type": "conjugation",
+  "cheatsheetUrl": "https://migaku.com/blog/japanese/japanese-casual-form",
+  "questions": [
+    {
+      "prompt": "書きますけど",
+      "reading": "かきますけど",
+      "romaji": "Kakimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "書くけど",
+      "answerRomaji": "kakukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 書く + けど"
+    },
+    {
+      "prompt": "読みますけど",
+      "reading": "よみますけど",
+      "romaji": "Yomimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "読むけど",
+      "answerRomaji": "yomukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 読む + けど"
+    },
+    {
+      "prompt": "飲みますけど",
+      "reading": "のみますけど",
+      "romaji": "Nomimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "飲むけど",
+      "answerRomaji": "nomukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 飲む + けど"
+    },
+    {
+      "prompt": "行きますけど",
+      "reading": "いきますけど",
+      "romaji": "Ikimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "行くけど",
+      "answerRomaji": "ikukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 行く + けど"
+    },
+    {
+      "prompt": "帰りますけど",
+      "reading": "かえりますけど",
+      "romaji": "Kaerimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "帰るけど",
+      "answerRomaji": "kaerukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 帰る + けど"
+    },
+    {
+      "prompt": "買いますけど",
+      "reading": "かいますけど",
+      "romaji": "Kaimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "買うけど",
+      "answerRomaji": "kaukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 買う + けど"
+    },
+    {
+      "prompt": "待ちますけど",
+      "reading": "まちますけど",
+      "romaji": "Machimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "待つけど",
+      "answerRomaji": "matsukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 待つ + けど"
+    },
+    {
+      "prompt": "話しますけど",
+      "reading": "はなしますけど",
+      "romaji": "Hanashimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "話すけど",
+      "answerRomaji": "hanasukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 話す + けど"
+    },
+    {
+      "prompt": "遊びますけど",
+      "reading": "あそびますけど",
+      "romaji": "Asobimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "遊ぶけど",
+      "answerRomaji": "asobukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 遊ぶ + けど"
+    },
+    {
+      "prompt": "食べますけど",
+      "reading": "たべますけど",
+      "romaji": "Tabemasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "食べるけど",
+      "answerRomaji": "taberukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 食べる + けど"
+    },
+    {
+      "prompt": "見ますけど",
+      "reading": "みますけど",
+      "romaji": "Mimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "見るけど",
+      "answerRomaji": "mirukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 見る + けど"
+    },
+    {
+      "prompt": "起きますけど",
+      "reading": "おきますけど",
+      "romaji": "Okimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "起きるけど",
+      "answerRomaji": "okirukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 起きる + けど"
+    },
+    {
+      "prompt": "寝ますけど",
+      "reading": "ねますけど",
+      "romaji": "Nemasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "寝るけど",
+      "answerRomaji": "nerukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 寝る + けど"
+    },
+    {
+      "prompt": "教えますけど",
+      "reading": "おしえますけど",
+      "romaji": "Oshiemasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "教えるけど",
+      "answerRomaji": "oshierukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 教える + けど"
+    },
+    {
+      "prompt": "借りますけど",
+      "reading": "かりますけど",
+      "romaji": "Karimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "借りるけど",
+      "answerRomaji": "karirukedo",
+      "difficulty": "N5",
+      "hint": "ます → 辞書形: 借りる + けど"
+    },
+    {
+      "prompt": "来ますけど",
+      "reading": "きますけど",
+      "romaji": "Kimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "来るけど",
+      "answerRomaji": "kurukedo",
+      "difficulty": "N5",
+      "hint": "irregular: 来る + けど"
+    },
+    {
+      "prompt": "しますけど",
+      "reading": "しますけど",
+      "romaji": "Shimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "するけど",
+      "answerRomaji": "surukedo",
+      "difficulty": "N5",
+      "hint": "irregular: する + けど"
+    },
+    {
+      "prompt": "勉強しますけど",
+      "reading": "べんきょうしますけど",
+      "romaji": "Benkyoushimasu kedo",
+      "cue": "普通形 + けど",
+      "answer": "勉強するけど",
+      "answerRomaji": "benkyousurukedo",
+      "difficulty": "N5",
+      "hint": "する-verb: 勉強する + けど"
+    },
+    {
+      "prompt": "行きませんけど",
+      "reading": "いきませんけど",
+      "romaji": "Ikimasen kedo",
+      "cue": "普通形 + けど",
+      "answer": "行かないけど",
+      "answerRomaji": "ikanaikedo",
+      "difficulty": "N5",
+      "hint": "ません → ない形: 行かない + けど"
+    },
+    {
+      "prompt": "食べませんけど",
+      "reading": "たべませんけど",
+      "romaji": "Tabemasen kedo",
+      "cue": "普通形 + けど",
+      "answer": "食べないけど",
+      "answerRomaji": "tabenaikedo",
+      "difficulty": "N5",
+      "hint": "ません → ない形: 食べない + けど"
+    },
+    {
+      "prompt": "しませんけど",
+      "reading": "しませんけど",
+      "romaji": "Shimasen kedo",
+      "cue": "普通形 + けど",
+      "answer": "しないけど",
+      "answerRomaji": "shinaikedo",
+      "difficulty": "N5",
+      "hint": "irregular: しない + けど"
+    },
+    {
+      "prompt": "来ませんけど",
+      "reading": "きませんけど",
+      "romaji": "Kimasen kedo",
+      "cue": "普通形 + けど",
+      "answer": "来ないけど",
+      "answerRomaji": "konaikedo",
+      "difficulty": "N5",
+      "hint": "irregular: 来ない (こない) + けど"
+    },
+    {
+      "prompt": "書きましたけど",
+      "reading": "かきましたけど",
+      "romaji": "Kakimashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "書いたけど",
+      "answerRomaji": "kaitakedo",
+      "difficulty": "N5",
+      "hint": "ました → た形: 書いた + けど"
+    },
+    {
+      "prompt": "飲みましたけど",
+      "reading": "のみましたけど",
+      "romaji": "Nomimashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "飲んだけど",
+      "answerRomaji": "nondakedo",
+      "difficulty": "N5",
+      "hint": "ました → た形: 飲んだ + けど"
+    },
+    {
+      "prompt": "行きましたけど",
+      "reading": "いきましたけど",
+      "romaji": "Ikimashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "行ったけど",
+      "answerRomaji": "ittakedo",
+      "difficulty": "N5",
+      "hint": "ました → た形: 行った + けど"
+    },
+    {
+      "prompt": "食べましたけど",
+      "reading": "たべましたけど",
+      "romaji": "Tabemashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "食べたけど",
+      "answerRomaji": "tabetakedo",
+      "difficulty": "N5",
+      "hint": "ました → た形: 食べた + けど"
+    },
+    {
+      "prompt": "しましたけど",
+      "reading": "しましたけど",
+      "romaji": "Shimashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "したけど",
+      "answerRomaji": "shitakedo",
+      "difficulty": "N5",
+      "hint": "irregular: した + けど"
+    },
+    {
+      "prompt": "来ましたけど",
+      "reading": "きましたけど",
+      "romaji": "Kimashita kedo",
+      "cue": "普通形 + けど",
+      "answer": "来たけど",
+      "answerRomaji": "kitakedo",
+      "difficulty": "N5",
+      "hint": "irregular: 来た (きた) + けど"
+    },
+    {
+      "prompt": "行きませんでしたけど",
+      "reading": "いきませんでしたけど",
+      "romaji": "Ikimasen deshita kedo",
+      "cue": "普通形 + けど",
+      "answer": "行かなかったけど",
+      "answerRomaji": "ikanakattakedo",
+      "difficulty": "N5",
+      "hint": "ませんでした → なかった: 行かなかった + けど"
+    },
+    {
+      "prompt": "食べませんでしたけど",
+      "reading": "たべませんでしたけど",
+      "romaji": "Tabemasen deshita kedo",
+      "cue": "普通形 + けど",
+      "answer": "食べなかったけど",
+      "answerRomaji": "tabenakattakedo",
+      "difficulty": "N5",
+      "hint": "ませんでした → なかった: 食べなかった + けど"
+    },
+    {
+      "prompt": "おいしいですけど",
+      "reading": "おいしいですけど",
+      "romaji": "Oishii desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "おいしいけど",
+      "answerRomaji": "oishiikedo",
+      "difficulty": "N5",
+      "hint": "い-adjective: drop です, keep けど"
+    },
+    {
+      "prompt": "高いですけど",
+      "reading": "たかいですけど",
+      "romaji": "Takai desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "高いけど",
+      "answerRomaji": "takaikedo",
+      "difficulty": "N5",
+      "hint": "い-adjective: drop です, keep けど"
+    },
+    {
+      "prompt": "寒いですけど",
+      "reading": "さむいですけど",
+      "romaji": "Samui desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "寒いけど",
+      "answerRomaji": "samuikedo",
+      "difficulty": "N5",
+      "hint": "い-adjective: drop です, keep けど"
+    },
+    {
+      "prompt": "忙しいですけど",
+      "reading": "いそがしいですけど",
+      "romaji": "Isogashii desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "忙しいけど",
+      "answerRomaji": "isogashiikedo",
+      "difficulty": "N5",
+      "hint": "い-adjective: drop です, keep けど"
+    },
+    {
+      "prompt": "いいですけど",
+      "reading": "いいですけど",
+      "romaji": "Ii desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "いいけど",
+      "answerRomaji": "iikedo",
+      "difficulty": "N5",
+      "hint": "いい stays いい (not よい) + けど"
+    },
+    {
+      "prompt": "おいしくないですけど",
+      "reading": "おいしくないですけど",
+      "romaji": "Oishikunai desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "おいしくないけど",
+      "answerRomaji": "oishikunaikedo",
+      "difficulty": "N5",
+      "hint": "negative い-adjective: drop です, keep ない + けど"
+    },
+    {
+      "prompt": "高かったですけど",
+      "reading": "たかかったですけど",
+      "romaji": "Takakatta desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "高かったけど",
+      "answerRomaji": "takakattakedo",
+      "difficulty": "N5",
+      "hint": "past い-adjective: 高かった + けど"
+    },
+    {
+      "prompt": "よかったですけど",
+      "reading": "よかったですけど",
+      "romaji": "Yokatta desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "よかったけど",
+      "answerRomaji": "yokattakedo",
+      "difficulty": "N5",
+      "hint": "past of いい: よかった + けど"
+    },
+    {
+      "prompt": "おいしくなかったですけど",
+      "reading": "おいしくなかったですけど",
+      "romaji": "Oishikunakatta desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "おいしくなかったけど",
+      "answerRomaji": "oishikunakattakedo",
+      "difficulty": "N5",
+      "hint": "negative past い-adjective: おいしくなかった + けど"
+    },
+    {
+      "prompt": "静かですけど",
+      "reading": "しずかですけど",
+      "romaji": "Shizuka desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "静かだけど",
+      "answerRomaji": "shizukadakedo",
+      "difficulty": "N5",
+      "hint": "な-adjective: 静かだ + けど"
+    },
+    {
+      "prompt": "元気ですけど",
+      "reading": "げんきですけど",
+      "romaji": "Genki desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "元気だけど",
+      "answerRomaji": "genkidakedo",
+      "difficulty": "N5",
+      "hint": "な-adjective: 元気だ + けど"
+    },
+    {
+      "prompt": "便利ですけど",
+      "reading": "べんりですけど",
+      "romaji": "Benri desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "便利だけど",
+      "answerRomaji": "benridakedo",
+      "difficulty": "N5",
+      "hint": "な-adjective: 便利だ + けど"
+    },
+    {
+      "prompt": "きれいですけど",
+      "reading": "きれいですけど",
+      "romaji": "Kirei desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "きれいだけど",
+      "answerRomaji": "kireidakedo",
+      "difficulty": "N5",
+      "hint": "な-adjective: きれいだ + けど"
+    },
+    {
+      "prompt": "静かじゃないですけど",
+      "reading": "しずかじゃないですけど",
+      "romaji": "Shizuka ja nai desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "静かじゃないけど",
+      "answerRomaji": "shizukajanaikedo",
+      "difficulty": "N5",
+      "hint": "negative な-adjective: 静かじゃない + けど"
+    },
+    {
+      "prompt": "元気でしたけど",
+      "reading": "げんきでしたけど",
+      "romaji": "Genki deshita kedo",
+      "cue": "普通形 + けど",
+      "answer": "元気だったけど",
+      "answerRomaji": "genkidattakedo",
+      "difficulty": "N5",
+      "hint": "past な-adjective: 元気だった + けど"
+    },
+    {
+      "prompt": "静かじゃなかったですけど",
+      "reading": "しずかじゃなかったですけど",
+      "romaji": "Shizuka ja nakatta desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "静かじゃなかったけど",
+      "answerRomaji": "shizukajanakattakedo",
+      "difficulty": "N5",
+      "hint": "negative past な-adjective: 静かじゃなかった + けど"
+    },
+    {
+      "prompt": "学生ですけど",
+      "reading": "がくせいですけど",
+      "romaji": "Gakusei desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "学生だけど",
+      "answerRomaji": "gakuseidakedo",
+      "difficulty": "N5",
+      "hint": "noun: 学生だ + けど"
+    },
+    {
+      "prompt": "先生ですけど",
+      "reading": "せんせいですけど",
+      "romaji": "Sensei desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "先生だけど",
+      "answerRomaji": "senseidakedo",
+      "difficulty": "N5",
+      "hint": "noun: 先生だ + けど"
+    },
+    {
+      "prompt": "学生じゃないですけど",
+      "reading": "がくせいじゃないですけど",
+      "romaji": "Gakusei ja nai desu kedo",
+      "cue": "普通形 + けど",
+      "answer": "学生じゃないけど",
+      "answerRomaji": "gakuseijanaikedo",
+      "difficulty": "N5",
+      "hint": "negative noun: 学生じゃない + けど"
+    },
+    {
+      "prompt": "学生でしたけど",
+      "reading": "がくせいでしたけど",
+      "romaji": "Gakusei deshita kedo",
+      "cue": "普通形 + けど",
+      "answer": "学生だったけど",
+      "answerRomaji": "gakuseidattakedo",
+      "difficulty": "N5",
+      "hint": "past noun: 学生だった + けど"
+    }
+  ]
+}

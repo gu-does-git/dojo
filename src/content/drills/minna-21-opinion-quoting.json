@@ -1,0 +1,129 @@
+{
+  "id": "minna-21-opinion-quoting",
+  "title": "Minna 21 — と思います・と言います",
+  "description": "Given a polite sentence, type the predicate with the pattern in the cue: と思います, と言いました, でしょう, ないと, Nでも.",
+  "level": "N5",
+  "type": "conjugation",
+  "questions": [
+    {
+      "prompt": "明日は 雨が 降ります。",
+      "reading": "あしたは あめが ふります。",
+      "romaji": "Ashita wa ame ga furimasu.",
+      "cue": "と思います",
+      "answer": "降ると思います",
+      "answerRomaji": "furutoomoimasu",
+      "difficulty": "N5",
+      "hint": "普通形 + と思います: 降ります → 降る"
+    },
+    {
+      "prompt": "日本語は おもしろいです。",
+      "reading": "にほんごは おもしろいです。",
+      "romaji": "Nihongo wa omoshiroi desu.",
+      "cue": "と思います",
+      "answer": "おもしろいと思います",
+      "answerRomaji": "omoshiroitoomoimasu",
+      "difficulty": "N5",
+      "hint": "い-adjective keeps い before と思います"
+    },
+    {
+      "prompt": "この 町は 静かです。",
+      "reading": "この まちは しずかです。",
+      "romaji": "Kono machi wa shizuka desu.",
+      "cue": "と思います",
+      "answer": "静かだと思います",
+      "answerRomaji": "shizukadatoomoimasu",
+      "difficulty": "N5",
+      "hint": "な-adjective takes だ: 静かだ + と思います"
+    },
+    {
+      "prompt": "ミラーさんは 学生です。",
+      "reading": "ミラーさんは がくせいです。",
+      "romaji": "Miraa-san wa gakusei desu.",
+      "cue": "と思います",
+      "answer": "学生だと思います",
+      "answerRomaji": "gakuseidatoomoimasu",
+      "difficulty": "N5",
+      "hint": "noun takes だ: 学生だ + と思います"
+    },
+    {
+      "prompt": "ミラーさんは 来週 東京へ 行きます。",
+      "reading": "ミラーさんは らいしゅう とうきょうへ いきます。",
+      "romaji": "Miraa-san wa raishuu Toukyou e ikimasu.",
+      "cue": "と言いました",
+      "answer": "行くと言いました",
+      "answerRomaji": "ikutoiimashita",
+      "difficulty": "N5",
+      "hint": "quote with the plain form: 行く + と言いました"
+    },
+    {
+      "prompt": "明日は 晴れます。",
+      "reading": "あしたは はれます。",
+      "romaji": "Ashita wa haremasu.",
+      "cue": "でしょう",
+      "answer": "晴れるでしょう",
+      "answerRomaji": "harerudeshou",
+      "difficulty": "N5",
+      "hint": "plain form + でしょう: 晴れる + でしょう"
+    },
+    {
+      "prompt": "もう 帰ります。",
+      "reading": "もう かえります。",
+      "romaji": "Mou kaerimasu.",
+      "cue": "ないと",
+      "answer": "帰らないと",
+      "answerRomaji": "kaeranaito",
+      "difficulty": "N5",
+      "hint": "ない形 + と = have to: 帰らない + と"
+    },
+    {
+      "prompt": "明日 早く 起きます。",
+      "reading": "あした はやく おきます。",
+      "romaji": "Ashita hayaku okimasu.",
+      "cue": "ないと",
+      "answer": "起きないと",
+      "answerRomaji": "okinaito",
+      "difficulty": "N5",
+      "hint": "ない形 + と = have to: 起きない + と"
+    },
+    {
+      "prompt": "お茶を 飲みませんか。",
+      "reading": "おちゃを のみませんか。",
+      "romaji": "Ocha o nomimasen ka.",
+      "cue": "でも (suggestion)",
+      "answer": "お茶でも",
+      "answerRomaji": "ochademo",
+      "difficulty": "N5",
+      "hint": "N + でも = or something: お茶 + でも"
+    },
+    {
+      "prompt": "あの 人は ミラーさんです。",
+      "reading": "あの ひとは ミラーさんです。",
+      "romaji": "Ano hito wa Miraa-san desu.",
+      "cue": "たぶん",
+      "answer": "でしょう",
+      "answerRomaji": "deshou",
+      "difficulty": "N5",
+      "hint": "でしょう seeks confirmation: です → でしょう"
+    },
+    {
+      "prompt": "先生は 明日 テストが あります。",
+      "reading": "せんせいは あした テストが あります。",
+      "romaji": "Sensei wa ashita tesuto ga arimasu.",
+      "cue": "と言いました",
+      "answer": "あると言いました",
+      "answerRomaji": "arutoiimashita",
+      "difficulty": "N5",
+      "hint": "あります → ある + と言いました"
+    },
+    {
+      "prompt": "その 映画は あまり おもしろくないです。",
+      "reading": "その えいがは あまり おもしろくないです。",
+      "romaji": "Sono eiga wa amari omoshirokunai desu.",
+      "cue": "と思います",
+      "answer": "おもしろくないと思います",
+      "answerRomaji": "omoshirokunaitoomoimasu",
+      "difficulty": "N5",
+      "hint": "negative い-adjective keeps ない before と思います"
+    }
+  ]
+}
