@@ -68,7 +68,7 @@
     {
       "prompt": "わたしは 弟に お菓子を ___。",
       "reading": "わたしは おとうとに おかしを ___。",
-      "romaji": "Watashi wa otōto ni okashi o ___.",
+      "romaji": "Watashi wa otooto ni okashi o ___.",
       "answer": "買ってあげました",
       "answerRomaji": "katteagemashita",
       "difficulty": "N5",
@@ -88,7 +88,7 @@
     {
       "prompt": "母は わたしに セーターを ___。",
       "reading": "ははは わたしに セーターを ___。",
-      "romaji": "Haha wa watashi ni sētā o ___.",
+      "romaji": "Haha wa watashi ni seetaa o ___.",
       "answer": "作ってくれました",
       "answerRomaji": "tsukuttekuremashita",
       "difficulty": "N5",
@@ -118,7 +118,7 @@
     {
       "prompt": "わたしは 課長に レポートを ___。",
       "reading": "わたしは かちょうに レポートを ___。",
-      "romaji": "Watashi wa kachō ni repōto o ___.",
+      "romaji": "Watashi wa kachoo ni repooto o ___.",
       "answer": "見てもらいました",
       "answerRomaji": "mitemoraimashita",
       "difficulty": "N5",

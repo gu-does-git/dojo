@@ -52,7 +52,7 @@
       "answer": "聞いた",
       "answerRomaji": "kiita",
       "politeAnswer": "聞きました",
-      "politeAnswerRomaji": "kiokimashita",
+      "politeAnswerRomaji": "kikimashita",
       "difficulty": "N5",
       "hint": "Group 1 verb ending in く → いた"
     },
@@ -361,7 +361,7 @@
       "romaji": "kanjiru",
       "answer": "感じた",
       "answerRomaji": "kanjita",
-      "politeAnswer": "感じしました",
+      "politeAnswer": "感じました",
       "politeAnswerRomaji": "kanjimashita",
       "difficulty": "N5",
       "hint": "Group 2 verb ending in る → た"
@@ -400,9 +400,9 @@
       "prompt": "続ける",
       "romaji": "tsuzukeru",
       "answer": "続けた",
-      "answerRomaji": "tsuzuketa",
+      "answerRomaji": "tuduketa",
       "politeAnswer": "続けました",
-      "politeAnswerRomaji": "tsuzukemashita",
+      "politeAnswerRomaji": "tudukemashita",
       "difficulty": "N5",
       "hint": "Group 2 verb ending in ける → けた"
     },

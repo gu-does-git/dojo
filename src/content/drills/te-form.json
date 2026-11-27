@@ -199,7 +199,7 @@
     {
       "prompt": "遊ぶ",
       "romaji": "asobu",
-      "answer": "飲んで",
+      "answer": "遊んで",
       "answerRomaji": "asonde",
       "politeAnswer": "遊びまして",
       "politeAnswerRomaji": "asobimashite",
@@ -309,7 +309,7 @@
     {
       "prompt": "働く",
       "romaji": "hataraku",
-      "answer": "動いて",
+      "answer": "働いて",
       "answerRomaji": "hataraite",
       "politeAnswer": "働きまして",
       "politeAnswerRomaji": "hatarakimashite",
@@ -370,9 +370,9 @@
       "prompt": "続ける",
       "romaji": "tsuzukeru",
       "answer": "続けて",
-      "answerRomaji": "tsuzukete",
+      "answerRomaji": "tudukete",
       "politeAnswer": "続けまして",
-      "politeAnswerRomaji": "tsuzukemashite",
+      "politeAnswerRomaji": "tudukemashite",
       "difficulty": "N5",
       "hint": "Group 2 verb ending in ける → けて"
     },
@@ -401,7 +401,7 @@
       "romaji": "sawaru",
       "answer": "触って",
       "answerRomaji": "sawatte",
-      "politeAnswer": "触れまして",
+      "politeAnswer": "触りまして",
       "politeAnswerRomaji": "sawarimashite",
       "difficulty": "N5",
       "hint": "Group 1 verb ending in る → って"
@@ -412,7 +412,7 @@
       "answer": "降って",
       "answerRomaji": "futte",
       "politeAnswer": "降りまして",
-      "politeAnswerRomaji": "orimashite",
+      "politeAnswerRomaji": "furimashite",
       "difficulty": "N5",
       "hint": "Group 1 verb ending in る → って"
     },

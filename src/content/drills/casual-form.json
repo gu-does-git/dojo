@@ -273,7 +273,7 @@
       "prompt": "泳ぎました",
       "romaji": "oyogimashita",
       "answer": "泳いだ",
-      "answerRomaji": "oyoita",
+      "answerRomaji": "oyoida",
       "difficulty": "N5",
       "hint": "Group 1 verb ending in ぐ → いだ",
       "tense": "Past"
@@ -404,7 +404,7 @@
     },
     {
       "prompt": "待ちませんでした",
-      "romaji": "machimasesendeshita",
+      "romaji": "machimasendeshita",
       "answer": "待たなかった",
       "answerRomaji": "matanakatta",
       "difficulty": "N5",
