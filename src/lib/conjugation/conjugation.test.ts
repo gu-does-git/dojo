@@ -12,6 +12,13 @@ function verb(kanji: string) {
 }
 
 const CASES: Array<{ verb: string; form: FormId; kanji: string; kana: string }> = [
+  { verb: '書く', form: 'dictionary', kanji: '書く', kana: 'かく' },
+  { verb: '食べる', form: 'dictionary', kanji: '食べる', kana: 'たべる' },
+  { verb: 'する', form: 'dictionary', kanji: 'する', kana: 'する' },
+  { verb: '来る', form: 'dictionary', kanji: '来る', kana: 'くる' },
+  { verb: 'ある', form: 'dictionary', kanji: 'ある', kana: 'ある' },
+  { verb: '行く', form: 'dictionary', kanji: '行く', kana: 'いく' },
+
   { verb: '書く', form: 'masu', kanji: '書きます', kana: 'かきます' },
   { verb: '書く', form: 'masen', kanji: '書きません', kana: 'かきません' },
   { verb: '書く', form: 'mashita', kanji: '書きました', kana: 'かきました' },
@@ -83,6 +90,16 @@ describe('conjugate', () => {
     expect(conjugate(verb('ある'), 'nai').rule).toBe('Exception: ある → ない');
     expect(conjugate(verb('書く'), 'masen-deshita').rule).toBe('ます-stem + ませんでした');
     expect(conjugate(verb('書く'), 'nakatta').rule).toBe('ない form − い + かった');
+  });
+
+  it('never changes the verb in dictionary form', () => {
+    for (const entry of VERBS) {
+      expect(conjugate(entry, 'dictionary')).toEqual({
+        kanji: entry.kanji,
+        kana: entry.kana,
+        rule: 'Dictionary form — the base nothing is derived from',
+      });
+    }
   });
 });
 

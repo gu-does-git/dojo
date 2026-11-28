@@ -17,6 +17,7 @@ export interface Prefs {
 export interface GymQuestion {
   verb: Verb;
   form: FormSpec;
+  promptForm: FormId;
   kind: QuestionKind;
   options: FormSpec[];
 }
@@ -24,6 +25,7 @@ export interface GymQuestion {
 export interface Attempt {
   verb: Verb;
   form: FormSpec;
+  promptForm: FormId;
   kind: GymQuestion['kind'];
   correct: boolean;
   ms: number;
@@ -48,8 +50,10 @@ export const GROUP_TONE: Record<VerbType, string> = {
 
 export const formLabel = (hint: string) => hint.charAt(0).toUpperCase() + hint.slice(1);
 
+export const promptFormFor = (form: FormId): FormId => (form === 'dictionary' ? 'masu' : 'dictionary');
+
 export const DEFAULT_PREFS: Prefs = {
-  forms: ['masu', 'masen', 'mashita', 'masen-deshita', 'te', 'naide', 'ta', 'nakatta', 'nai'],
+  forms: ['dictionary', 'masu', 'masen', 'mashita', 'masen-deshita', 'te', 'naide', 'ta', 'nakatta', 'nai'],
   groups: ['u', 'ru', 'irr'],
   length: 20,
   help: 'normal',

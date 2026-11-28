@@ -10,7 +10,7 @@ export interface Verb {
   jlpt: 'N5' | 'N4';
 }
 
-export type FormId = 'masu' | 'masen' | 'mashita' | 'masen-deshita' | 'te' | 'naide' | 'ta' | 'nakatta' | 'nai';
+export type FormId = 'dictionary' | 'masu' | 'masen' | 'mashita' | 'masen-deshita' | 'te' | 'naide' | 'ta' | 'nakatta' | 'nai';
 
 export interface FormSpec {
   id: FormId;
@@ -25,15 +25,16 @@ export interface Conjugated {
 }
 
 export const FORMS: FormSpec[] = [
+  { id: 'dictionary', label: '辞書形', hint: 'dictionary · plain present' },
   { id: 'masu', label: 'ます', hint: 'polite present' },
   { id: 'masen', label: 'ません', hint: 'polite negative' },
   { id: 'mashita', label: 'ました', hint: 'polite past' },
   { id: 'masen-deshita', label: 'ませんでした', hint: 'polite past negative' },
-  { id: 'te', label: 'て', hint: 'linking form' },
-  { id: 'naide', label: 'ないで', hint: 'negative te form' },
-  { id: 'ta', label: 'た', hint: 'plain past' },
-  { id: 'nakatta', label: 'なかった', hint: 'plain past negative' },
-  { id: 'nai', label: 'ない', hint: 'plain negative' },
+  { id: 'te', label: 'て', hint: 'te form' },
+  { id: 'naide', label: 'ないで', hint: 'te form negative' },
+  { id: 'ta', label: 'た', hint: 'ta form · plain past' },
+  { id: 'nakatta', label: 'なかった', hint: 'ta form negative · plain past negative' },
+  { id: 'nai', label: 'ない', hint: 'nai form · plain negative' },
 ];
 
 export { VERBS };
@@ -111,6 +112,10 @@ function base(verb: Verb, kind: StemKind): Stem {
 }
 
 export function conjugate(verb: Verb, form: FormId): Conjugated {
+  if (form === 'dictionary') {
+    return { kanji: verb.kanji, kana: verb.kana, rule: 'Dictionary form — the base nothing is derived from' };
+  }
+
   if (form === 'nai' || form === 'te' || form === 'ta') return base(verb, form);
 
   if (form === 'masu') {

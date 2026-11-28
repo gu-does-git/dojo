@@ -7,11 +7,11 @@ import type { FormId, FormSpec, Verb } from '../../lib/conjugation';
 import { SetupPanel } from './SetupPanel';
 import { QuestionCard } from './QuestionCard';
 import { SummaryPanel } from './SummaryPanel';
-import { DEFAULT_PREFS, type Attempt, type Feedback, type GymQuestion, type Prefs } from './types';
+import { DEFAULT_PREFS, promptFormFor, type Attempt, type Feedback, type GymQuestion, type Prefs } from './types';
 
 type Screen = 'setup' | 'question' | 'summary';
 
-const PREFS_KEY = 'dojo.gym.prefs';
+const PREFS_KEY = 'dojo.gym.prefs.v2';
 const HELP_DEFAULT = {
   beginner: { furi: true, romaji: true },
   normal: { furi: true, romaji: false },
@@ -89,7 +89,13 @@ function makeQuestion(prefs: Prefs, prev?: GymQuestion): GymQuestion | null {
     form = forms[Math.floor(Math.random() * forms.length)];
   }
   const kind = prefs.kinds.length === 1 ? prefs.kinds[0] : Math.random() < 0.5 ? 'recognition' : 'typing';
-  return { verb, form, kind, options: kind === 'recognition' ? recognitionOptions(form) : [] };
+  return {
+    verb,
+    form,
+    promptForm: promptFormFor(form.id),
+    kind,
+    options: kind === 'recognition' ? recognitionOptions(form) : [],
+  };
 }
 
 function buildQueue(prefs: Prefs, count: number): GymQuestion[] {
@@ -110,7 +116,13 @@ function missedQueue(attempts: Attempt[]): GymQuestion[] {
     const key = `${a.verb.kanji}|${a.form.id}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    out.push({ verb: a.verb, form: a.form, kind: a.kind, options: a.kind === 'recognition' ? recognitionOptions(a.form) : [] });
+    out.push({
+      verb: a.verb,
+      form: a.form,
+      promptForm: a.promptForm ?? promptFormFor(a.form.id),
+      kind: a.kind,
+      options: a.kind === 'recognition' ? recognitionOptions(a.form) : [],
+    });
   }
   return out;
 }
@@ -182,7 +194,18 @@ export default function GymSession() {
     (correct: boolean, given: string, ms: number) => {
       const question = queue[index];
       if (!question) return;
-      setAttempts((prev) => [...prev, { verb: question.verb, form: question.form, kind: question.kind, correct, ms, given }]);
+      setAttempts((prev) => [
+        ...prev,
+        {
+          verb: question.verb,
+          form: question.form,
+          promptForm: question.promptForm,
+          kind: question.kind,
+          correct,
+          ms,
+          given,
+        },
+      ]);
       if (correct) advanceRef.current();
       else setResult({ given });
     },

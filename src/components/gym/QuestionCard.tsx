@@ -34,6 +34,7 @@ function Diff({ given, expected }: { given: string; expected: string }) {
 export function QuestionCard({ question, index, total, help, showFuri, showRomaji, result, onAnswer, onAdvance }: Props) {
   const { verb, form, kind, options } = question;
   const answer = conjugate(verb, form.id);
+  const prompt = conjugate(verb, question.promptForm);
   const [value, setValue] = useState('');
   const [left, setLeft] = useState(5);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -155,9 +156,9 @@ export function QuestionCard({ question, index, total, help, showFuri, showRomaj
             <span className="text-xs text-fg-secondary">{formLabel(form.hint)}</span>
           </p>
           <p className={`text-4xl sm:text-5xl ${help !== 'challenge' ? GROUP_TONE[verb.type] : 'text-fg'}`}>
-            <FuriganaText word={verb.kanji} reading={verb.kana} showFuri={showFuri} />
+            <FuriganaText word={prompt.kanji} reading={prompt.kana} showFuri={showFuri} />
           </p>
-          {showRomaji && <p className="mt-2 text-sm text-muted">{toRomaji(verb.kana)}</p>}
+          {showRomaji && <p className="mt-2 text-sm text-muted">{toRomaji(prompt.kana)}</p>}
           <p className="mt-3 text-base text-fg-secondary">{verb.eng}</p>
           {help !== 'challenge' && <p className="mt-1 text-sm text-muted">{GROUP_LABEL[verb.type]}</p>}
           <div className="flex gap-2 mt-6">
