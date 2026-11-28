@@ -3,13 +3,12 @@ import { bind, toHiragana, toRomaji, unbind } from 'wanakana';
 import { conjugate } from '../../lib/conjugation';
 import type { FormSpec } from '../../lib/conjugation';
 import { FuriganaText } from '../FuriganaText';
-import { formLabel, GROUP_LABEL, type Feedback, type GymQuestion, type HelpLevel } from './types';
+import { formLabel, GROUP_LABEL, GROUP_TONE, type Feedback, type GymQuestion, type HelpLevel } from './types';
 
 interface Props {
   question: GymQuestion;
   index: number;
   total: number;
-  elapsedMs: number;
   help: HelpLevel;
   showFuri: boolean;
   showRomaji: boolean;
@@ -17,11 +16,6 @@ interface Props {
   onAnswer: (correct: boolean, given: string, ms: number) => void;
   onAdvance: () => void;
 }
-
-const clock = (ms: number) => {
-  const s = Math.floor(ms / 1000);
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-};
 
 function Diff({ given, expected }: { given: string; expected: string }) {
   const g = toHiragana(given.trim());
@@ -37,18 +31,7 @@ function Diff({ given, expected }: { given: string; expected: string }) {
   );
 }
 
-export function QuestionCard({
-  question,
-  index,
-  total,
-  elapsedMs,
-  help,
-  showFuri,
-  showRomaji,
-  result,
-  onAnswer,
-  onAdvance,
-}: Props) {
+export function QuestionCard({ question, index, total, help, showFuri, showRomaji, result, onAnswer, onAdvance }: Props) {
   const { verb, form, kind, options } = question;
   const answer = conjugate(verb, form.id);
   const [value, setValue] = useState('');
@@ -120,7 +103,7 @@ export function QuestionCard({
       aria-label={kind === 'recognition' ? 'Recognition question' : `${form.label} · ${formLabel(form.hint)}`}
     >
       <div className="flex items-baseline justify-between text-sm text-muted mb-2">
-        <span className="tabular-nums">{total > 0 ? `${index + 1} / ${total}` : `Endless · ${clock(elapsedMs)}`}</span>
+        <span className="tabular-nums">{total > 0 ? `${index + 1} / ${total}` : 'Endless'}</span>
         {kind === 'recognition' && <span>Recognition</span>}
       </div>
       <div
@@ -137,13 +120,14 @@ export function QuestionCard({
       {kind === 'recognition' ? (
         <div className="text-center">
           <p className="text-sm text-fg-secondary mb-4">Which form is this?</p>
-          <p className="text-4xl sm:text-5xl">
+          <p className={`text-4xl sm:text-5xl ${help !== 'challenge' ? GROUP_TONE[verb.type] : 'text-fg'}`}>
             <FuriganaText word={answer.kanji} reading={answer.kana} showFuri={showFuri} />
           </p>
           {showRomaji && <p className="mt-2 text-sm text-muted">{toRomaji(answer.kana)}</p>}
           <p className="mt-3 text-base text-fg-secondary">
             {verb.kanji} <span className="text-muted">· {verb.eng}</span>
           </p>
+          {help !== 'challenge' && <p className="mt-1 text-sm text-muted">{GROUP_LABEL[verb.type]}</p>}
           <div className="grid sm:grid-cols-2 gap-2 mt-6 text-left">
             {options.map((option, i) => (
               <button
@@ -164,20 +148,18 @@ export function QuestionCard({
         </div>
       ) : (
         <div className="text-center">
-          <p className="inline-flex items-baseline gap-2 rounded-pill border border-accent-mid bg-accent-soft px-4 py-1.5 mb-5">
+          <p className="inline-flex items-baseline gap-2 rounded-pill border border-accent-mid bg-accent-soft px-4 py-1.5 mb-7">
             <span lang="ja" className="font-display text-xl leading-none text-fg">
               {form.label}
             </span>
             <span className="text-xs text-fg-secondary">{formLabel(form.hint)}</span>
           </p>
-          <p className="text-4xl sm:text-5xl">
+          <p className={`text-4xl sm:text-5xl ${help !== 'challenge' ? GROUP_TONE[verb.type] : 'text-fg'}`}>
             <FuriganaText word={verb.kanji} reading={verb.kana} showFuri={showFuri} />
           </p>
           {showRomaji && <p className="mt-2 text-sm text-muted">{toRomaji(verb.kana)}</p>}
-          <p className="mt-3 text-base text-fg-secondary">
-            {verb.eng}
-            {help !== 'challenge' && <span className="text-muted"> · {GROUP_LABEL[verb.type]}</span>}
-          </p>
+          <p className="mt-3 text-base text-fg-secondary">{verb.eng}</p>
+          {help !== 'challenge' && <p className="mt-1 text-sm text-muted">{GROUP_LABEL[verb.type]}</p>}
           <div className="flex gap-2 mt-6">
             <input
               ref={inputRef}

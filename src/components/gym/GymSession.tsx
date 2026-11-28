@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { Icon } from '@iconify/react';
+import confetti from 'canvas-confetti';
 
 import { FORMS, VERBS } from '../../lib/conjugation';
 import type { FormId, FormSpec, Verb } from '../../lib/conjugation';
@@ -122,7 +124,7 @@ export default function GymSession() {
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [result, setResult] = useState<Feedback | null>(null);
   const [durationMs, setDurationMs] = useState(0);
-  const [now, setNow] = useState(0);
+
   const [review, setReview] = useState(false);
   const [showFuri, setShowFuri] = useState(HELP_DEFAULT.normal.furi);
   const [showRomaji, setShowRomaji] = useState(HELP_DEFAULT.normal.romaji);
@@ -141,7 +143,6 @@ export default function GymSession() {
     setShowFuri(defaults.furi);
     setShowRomaji(defaults.romaji);
     startRef.current = performance.now();
-    setNow(0);
     setScreen('question');
   };
 
@@ -177,12 +178,6 @@ export default function GymSession() {
     return () => clearTimeout(timer);
   }, [result]);
 
-  useEffect(() => {
-    if (screen !== 'question' || review || prefs.length !== 0) return;
-    const timer = setInterval(() => setNow(performance.now() - startRef.current), 500);
-    return () => clearInterval(timer);
-  }, [screen, review, prefs.length]);
-
   const handleAnswer = useCallback(
     (correct: boolean, given: string, ms: number) => {
       const question = queue[index];
@@ -211,6 +206,18 @@ export default function GymSession() {
     setDurationMs(performance.now() - startRef.current);
     setScreen('summary');
   }, [attempts.length, backToSetup]);
+
+  useEffect(() => {
+    if (screen !== 'summary' || attempts.length === 0) return;
+    if (attempts.filter((a) => a.correct).length / attempts.length < 0.8) return;
+    confetti({
+      particleCount: 120,
+      spread: 75,
+      origin: { y: 0.6 },
+      colors: ['#8f9ae0', '#b8952f', '#4e9a6d'],
+      disableForReducedMotion: true,
+    });
+  }, [screen, attempts]);
 
   useEffect(() => {
     const isField = (target: EventTarget | null) =>
@@ -275,11 +282,13 @@ export default function GymSession() {
               Finish session
             </button>
             <div className="flex items-center gap-4 tabular-nums">
-              <span aria-label={`${correctCount} correct`} className="text-success font-semibold">
-                ✓ {correctCount}
+              <span aria-label={`${correctCount} correct`} className="inline-flex items-center gap-1 text-success font-semibold">
+                <Icon icon="mdi:check-circle" className="w-4 h-4" />
+                {correctCount}
               </span>
-              <span aria-label={`${wrongCount} incorrect`} className="text-error font-semibold">
-                ✗ {wrongCount}
+              <span aria-label={`${wrongCount} incorrect`} className="inline-flex items-center gap-1 text-error font-semibold">
+                <Icon icon="mdi:close-circle" className="w-4 h-4" />
+                {wrongCount}
               </span>
               {accuracy !== null && <span className="text-fg-secondary">{accuracy}%</span>}
             </div>
@@ -294,7 +303,6 @@ export default function GymSession() {
             question={current}
             index={index}
             total={total}
-            elapsedMs={total > 0 ? 0 : now}
             help={prefs.help}
             showFuri={showFuri}
             showRomaji={showRomaji}

@@ -40,6 +40,12 @@ export const GROUP_LABEL: Record<VerbType, string> = {
   irr: 'Irregular',
 };
 
+export const GROUP_TONE: Record<VerbType, string> = {
+  u: 'text-gold',
+  ru: 'text-accent-text',
+  irr: 'text-success',
+};
+
 export const formLabel = (hint: string) => hint.charAt(0).toUpperCase() + hint.slice(1);
 
 export const DEFAULT_PREFS: Prefs = {
